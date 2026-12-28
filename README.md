@@ -6,7 +6,7 @@ An ESP32 parking system that controls the gate, tracks four slots and shows ever
 
 <img src="Hardware_Images/Front_View.jpg" width="420" alt="Front view of the parking model">
 
-[Overview](#system-overview) · [Features](#features) · [Block Diagram](#block-diagram) · [Hardware](#hardware) · [Working](#working-principle) · [Videos](#project-videos) · [Setup](#getting-started)
+[Overview](#system-overview) · [Features](#features) · [Block Diagram](#block-diagram) · [Hardware](#hardware) · [Working](#working-principle) · [Gallery](#hardware-gallery) · [Videos](#project-videos) · [Setup](#getting-started) · [Author](#author)
 
 </div>
 
@@ -110,7 +110,7 @@ This project automates a four-slot car park using an **ESP32**. Sensors detect c
 
 <table align="center">
 <tr><th align="center">Project Demonstration</th></tr>
-<tr><td align="center"><a href="PASTE_VIDEO_LINK">▶ Watch Video</a></td></tr>
+<tr><td align="center"><a href="https://drive.google.com/file/d/1-A1ZA74yb-EGgbc5nu4BIHDurdadyfyV/view?usp=drivesdk">▶ Watch Video</a></td></tr>
 </table>
 
 ## Getting Started
