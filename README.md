@@ -1,6 +1,6 @@
 <div align="center">
 
-# IoT Based Smart Car Parking System with Automated Gate Control
+# IoT Based Car Parking System with Automated Gate Control
 
 An ESP32 parking system that controls the gate, tracks four slots and shows everything on a web dashboard.
 
